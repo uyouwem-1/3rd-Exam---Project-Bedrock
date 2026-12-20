@@ -8,3 +8,7 @@ terraform/emulator.tfstate*
 evidence/emulator/
 emulator/
 *.auto.tfvars
+terraform/.terraform-emulator/
+terraform/emulator_override.tf
+terraform/emulator.tfstate*
+terraform/.terraform/
