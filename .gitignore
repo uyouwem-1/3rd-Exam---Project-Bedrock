@@ -1,0 +1,10 @@
+evidence/emulator/
+emulator/
+emulator_override.tf
+emulator.tfstate*
+.terraform-emulator/terraform/.terraform-emulator/
+terraform/emulator_override.tf
+terraform/emulator.tfstate*
+evidence/emulator/
+emulator/
+*.auto.tfvars
