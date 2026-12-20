@@ -30,4 +30,6 @@ terraform init -backend=false
 terraform validate
 terraform plan -var-file="emulator.tfvars" -out=emulator.tfplan
 ARCHITECTURAL DIAGRAM 
+
+![Project Bedrock Architecture](architecture.png)
 The architechtural diagram shows the various interconnectivity of the various components in the PROJECT BEDROCK.
