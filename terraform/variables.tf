@@ -29,6 +29,5 @@ variable "budget_email" {
 }
 
 variable "github_repo" {
-  type    = string
-  default = "uyouwem/3rd-exam-project-bedrock"
+  default = "uyouwem-1/3rd-Exam---Project-Bedrock"
 }
